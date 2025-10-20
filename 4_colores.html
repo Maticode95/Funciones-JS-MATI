@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4 Colores - Funciones y Eventos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .caja {
+      width: 200px;
+      height: 200px;
+      display: inline-block;
+      margin: 10px;
+      border: 2px solid black;
+      cursor: pointer;
+    }
+
+    #key {
+      width: 200px;
+      height: 200px;
+      background: white;
+      border: 2px solid black;
+      margin: 30px auto;
+    }
+
+    #contenedorGenerados {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ejercicio 2: 4 Colores y Teclado</h1>
+
+  <!-- Cuatro cajas con colores -->
+  <div id="div-azul" class="caja" style="background: blue;"></div>
+  <div id="div-rojo" class="caja" style="background: red;"></div>
+  <div id="div-verde" class="caja" style="background: green;"></div>
+  <div id="div-amarillo" class="caja" style="background: yellow;"></div>
+
+  <p>Haz click en cualquier caja para cambiar su color a negro.</p>
+
+  <!-- Div que cambia con el teclado -->
+  <div id="key"></div>
+  <p>Presiona 'a' (rosado), 's' (naranja), 'd' (celeste).<br>
+     Presiona 'q', 'w', 'e' para crear nuevos divs (morado, gris, café).</p>
+
+  <div id="contenedorGenerados"></div>
+
+  <script src="assets/js/4_colores.js" defer></script>
+</body>
+</html>
